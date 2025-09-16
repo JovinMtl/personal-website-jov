@@ -65,7 +65,7 @@ export default defineComponent ({
             'Jun': 'June',
             'Jul': 'July',
             'Aug': 'August',
-            'Sept': 'September',
+            'Sep': 'September',
             'Oct': 'October',
             'Nov': 'November',
             'Dec': 'December',
