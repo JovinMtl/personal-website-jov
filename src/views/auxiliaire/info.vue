@@ -25,7 +25,7 @@
                     <a class="textAdjust" :href="'tel:' + phoneNumber"
                         target="_blank"  rel="noopener noreferrer"
                         title="Phone Number">
-                        (+257) 61 966 892
+                        +257 61 966 892
                     </a>   
                 </div>
                 <div class="makeList">
