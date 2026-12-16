@@ -34,7 +34,7 @@
                 <ion-icon :icon="mailOutline"></ion-icon>
             </a>
             <span style="margin-left: .9rem;">&nbsp;</span>
-            <a href="https://wa.me/+25779071453" style="color: green;">
+            <a :href="'https://wa.me/' + phoneNumber" style="color: green;">
                 <ion-icon :icon="logoWhatsapp"></ion-icon>
             </a>
             
@@ -50,6 +50,7 @@ import { computed, defineComponent } from 'vue'
 import { IonIcon } from '@ionic/vue'
 import { logoWhatsapp, mailOutline, logoLinkedin } from 'ionicons/icons'
 import { Offer } from '../auxiliaire/types'
+import { phoneNumber } from '../../store/info'
 export default defineComponent ({
     components:{
         IonIcon,
@@ -85,6 +86,7 @@ export default defineComponent ({
         return {
             actualOption, offers,
             logoWhatsapp, mailOutline, logoLinkedin,
+            phoneNumber
         }
     },
 })

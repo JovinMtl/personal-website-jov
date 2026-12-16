@@ -4,7 +4,7 @@
             <div class="infoText">
                 <div class="textContainer">
                     <div class="makeList">
-                    <a class="logoColor" href="http://wa.me/+25779071453"
+                    <a class="logoColor" :href="'http://wa.me/' + phoneNumber"
                         target="_blank"  rel="noopener noreferrer" 
                         title="Connect to my Whatsapp number">
                         <ion-icon :src="personOutline" class="logoLarge"></ion-icon>
@@ -17,15 +17,15 @@
                     
                 </div>
                 <div class="makeList">
-                    <a class="logoColor" href="tel:+25779071453" 
-                        target="_blank"  rel="noopener noreferrer" 
+                    <a class="logoColor" :href="'tel:' + phoneNumber"
+                        target="_blank"  rel="noopener noreferrer"
                         title="Phone Number">
                         <ion-icon :src="phonePortraitOutline" class="logoLarge"></ion-icon>
                     </a>
-                    <a class="textAdjust" href="tel:+25779071453" 
+                    <a class="textAdjust" :href="'tel:' + phoneNumber"
                         target="_blank"  rel="noopener noreferrer"
                         title="Phone Number">
-                        (+257) 79 071 453  |  61 966 892
+                        (+257) 61 966 892
                     </a>   
                 </div>
                 <div class="makeList">
@@ -95,6 +95,7 @@
         logoGithub, calendarOutline, logoLinkedin, mapOutline,
     } from 'ionicons/icons'
     import { IonIcon } from '@ionic/vue'
+    import { phoneNumber } from '../../store/info'
 </script>
 <style scoped>
 .infoContainer{
